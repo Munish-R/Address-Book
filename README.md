@@ -40,15 +40,23 @@ Address-Book/
 ├── file.h
 ├── contacts.txt
 └── README.md
+```
 
 ## Compilation
 
-Compile the project using GCC: gcc main.c contact.c file.c -o addressbook
+Compile the project using GCC:
+
+```bash
+gcc main.c contact.c file.c -o addressbook
+```
 
 ## Execution
 
-Run the application: ./addressbook
+Run the application:
 
+```bash
+./addressbook
+```
 
 ## Concepts Demonstrated
 
@@ -64,5 +72,7 @@ Run the application: ./addressbook
 **Munish R**
 
 Electrical and Electronics Engineering Graduate | Embedded Systems Enthusiast
+
+GitHub: [Munish-R](https://github.com/Munish-R)
 
 GitHub: https://github.com/Munish-R
