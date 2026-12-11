@@ -30,6 +30,7 @@ The application uses structures and arrays to manage contact details and file ha
 
 ## Project Structure
 
+```text
 Address-Book/
 │
 ├── main.c
